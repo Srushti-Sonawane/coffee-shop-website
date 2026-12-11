@@ -1,0 +1,195 @@
+/* Basic Styles */
+body {
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    min-height: 75px;
+    padding: 15px 40px;
+    background-color: #211713;
+    color:white;
+}
+/*right menu*/
+
+.right-menu {
+    justify-content: flex-end;
+}
+
+
+
+
+/*left menu*/
+
+.left-menu, .right-menu {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+/* hamburger*/
+
+.hamburger{
+    cursor:pointer;
+    margin-right: 10px;
+}
+
+/* center logo*/
+.logo{ 
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.logo h3{
+    font-size: 20px;
+    font-family: Georgia,serif;
+}
+
+/*hover effect*/
+.navbar a:hover{
+    color: #c99b76;
+}
+
+
+/*section*/
+
+
+/* HERO SECTION */
+
+.hero {
+    height: 330px;
+    background-color: #211713;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px 10%;
+    color: white;
+}
+
+.hero-text {
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    font-family: Georgia, serif;
+}
+
+.hero-text p {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    background-color: #d9b69a;
+    color: #211713;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.hero-buttons a:hover {
+    background-color: white;
+}
+
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+/* WE SERVE SECTION */
+
+.serve {
+    text-align: center;
+    padding: 40px 10%;
+    background-color: white;
+}
+
+.serve h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.serve-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.serve-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.serve-item h3 {
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+.serve-item p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+/* ABOUT US SECTION */
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 10%;
+    background-color: white;
+    gap: 40px;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-text h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-image img {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
